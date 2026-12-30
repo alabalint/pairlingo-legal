@@ -5,7 +5,7 @@ Másold be a megfelelő mezőkbe App Store Connectben.
 
 ## Alapadatok
 
-*A szövegek forrása a [PairLingo repó `docs/`](https://github.com/alabalint/PairLingo/tree/main/docs) mappája (`APP_STORE_DESCRIPTION.md`, `APP_STORE_METADATA.md`) — ez a fájl az 1.8-as (2026. november) állapotot tükrözi — a szövegek az 1.8 kiadásával lépnek életbe.*
+*A szövegek forrása a [PairLingo repó `docs/`](https://github.com/alabalint/PairLingo/tree/main/docs) mappája (`APP_STORE_DESCRIPTION.md`, `APP_STORE_METADATA.md`) — ez a fájl az 1.9-es (2026. december) állapotot tükrözi.*
 
 - **Név (Name, max 30 karakter):** `PairLingo: Language Learning`
 - **Alcím (Subtitle, max 30 karakter):** `Match, Type & Flashcards`
@@ -42,13 +42,13 @@ IGAZÁN TÖBBNYELVŰ FELÜLET
 Nemcsak a tananyag: maga az alkalmazás is 6 nyelven érhető el (magyar, angol, német, spanyol, francia, olasz), azonnal váltható, újraindítás nélkül.
 
 MAI ADAG, AZ ÓRÁDON IS
-Egy koppintás elindítja a nap gyakorlását: az ismétlendő szavak és néhány új szó egy körben — te állítod be, naponta hány újat tanulj. Az Apple Watch app az órádon tanít és ismételtet, a kezdő- és zárolási képernyő meg az óralap widgetjei pedig megmutatják, mi vár rád, és a napi sorozatodat.
+Egy koppintás elindítja a nap gyakorlását: az ismétlendő szavak (naponta legfeljebb 40) és néhány új szó egy körben — te állítod be, naponta hány újat tanulj. Az Apple Watch app az órádon tanít és ismételtet, a kezdő- és zárolási képernyő meg az óralap widgetjei pedig megmutatják, mi vár rád, és a napi sorozatodat.
 
 IPHONE, IPAD, MAC ÉS APPLE WATCH
 Egy app minden Apple-eszközödre. Az iPaden a témakörök és az ismétlés-sorok a széles kijelzőt kitöltő rácsba rendeződnek; a natív Mac app ablak-eszköztárral, teljes menüsorral, billentyűparancsokkal és Beállítások ablakkal; az Apple Watch app jár mellé, iPhone nélkül is működik. A szavaid és a haladásod a saját iCloud-fiókodon át szinkronban marad.
 
 TOVÁBBI FUNKCIÓK
-• Egy cuki kis pók kabala, aki ünnepel a hibátlan köreidnél, és bátorít egy tévesztés után
+• Kis pók kabala, aki hálót sző a mérföldköveidből, ünnepel és bátorít
 • Opcionális példamondat bármelyik szóhoz, ami a megoldás megnézése után jelenik meg — kézzel írhatod, vagy CSV-ből is importálhatod
 • Kézi szóhozzáadás, csoportkezelés (szerkesztés, törlés, átnevezés, összevonás)
 • Elírás-tűrő gépelés: egy betűnyi elírást és minden felvett fordítást elfogad
@@ -107,7 +107,7 @@ Not just the content — the app's own interface is available in 6 languages (En
 Hungarian, German, Spanish, French, Italian), switchable instantly with no relaunch.
 
 TODAY'S SESSION, ON YOUR WRIST TOO
-One tap starts the day's work: the words that are due plus a few new ones, in one round —
+One tap starts the day's work: the words that are due (at most 40 a day) plus a few new ones —
 you set how many new words to learn per day. The Apple Watch app learns and reviews with you
 on your wrist, and widgets for the Home Screen, Lock Screen and watch face show what's
 waiting and your daily streak.
@@ -120,12 +120,12 @@ the iPhone. Your words and progress stay in sync between all of them through you
 account.
 
 MORE FEATURES
-• A friendly little spider mascot who celebrates your flawless rounds and cheers you on after a slip
+• A friendly spider mascot who weaves a web from your milestones, celebrates flawless rounds and cheers you on
 • Optional example sentences on any word, shown once you've seen the answer — write your own, or import them via CSV
-• Manual word entry, group management (edit, delete, rename, merge)
 • Forgiving typing: one-letter typos and any saved translation are accepted
 • The round summary lists missed words, with "One more round" to keep going
-• Search across all your words, and export them to CSV as a backup
+• Search all your words and export them to CSV as a backup
+• Manual word entry, group management (edit, delete, rename, merge)
 • Optional daily reminder at a time you choose — says how many words wait, quiet once you've practised. Local, no server involved
 • Choose your round size (4–10 words) and which direction to be asked in
 • Stats: daily practice streak, a seven-day practice chart, per-group accuracy
